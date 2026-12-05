@@ -35,3 +35,15 @@ The easiest way to deploy your Next.js app is to use the [Vercel Platform](https
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
 Force fresh build
+
+## Status
+
+<!-- STATUS:START -->
+Pull requests follow the PR standard (rules/PR_STANDARD_RULE.md in agent-queue).
+<!-- STATUS:END -->
+
+## What's new
+
+<!-- WHATS-NEW:START -->
+- 2026-12-04 ci(pr-standard): adopt the shared PR standard and README blocks
+<!-- WHATS-NEW:END -->
